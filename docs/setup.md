@@ -682,7 +682,7 @@ directories (`data`, `media`, `consume` and `export`) must be writable by that u
 services:
   webserver:
     image: ghcr.io/paperless-ngx/paperless-ngx:latest
-    user: "1000:1000"
+    user: '1000:1000'
     security_opt:
       - no-new-privileges:true
 ```
