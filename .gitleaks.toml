@@ -1,0 +1,11 @@
+# Dummy credentials and sample data committed on purpose by the test suite.
+# Keep this list tight: review it whenever a path is renamed or removed.
+[allowlist]
+description = "Test fixtures and sample emails with dummy credentials"
+paths = [
+  '''src/paperless_mail/tests/helpers\.py''',
+  '''src/paperless_mail/tests/test_mail\.py''',
+  '''src/documents/tests/test_api_profile\.py''',
+  '''src/documents/tests/samples/eml_with_umlaut\.eml''',
+  '''src-ui/src/app/components/common/profile-edit-dialog/profile-edit-dialog\.spec\.ts''',
+]

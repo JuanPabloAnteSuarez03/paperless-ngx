@@ -64,7 +64,8 @@ jobs:
         run: |
           docker run --rm -v "$PWD:/repo" \
             ghcr.io/gitleaks/gitleaks:v8.28.0@sha256:cdbb7c955abce02001a9f6c9f602fb195b7fadc1e812065883f695d1eeaba854 \
-            detect --source=/repo --no-banner --redact --exit-code=1
+            detect --source=/repo --config=/repo/.gitleaks.toml \
+            --no-banner --redact --exit-code=1
   osv-scanner:
     name: Dependency Vulnerabilities
     runs-on: ubuntu-26.04
